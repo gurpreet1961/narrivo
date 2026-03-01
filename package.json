@@ -1,0 +1,32 @@
+{
+  "name": "Narrivo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.37.0",
+    "@vapi-ai/server-sdk": "^0.11.0",
+    "@vapi-ai/web": "^2.5.2",
+    "mongodb": "^7.1.0",
+    "mongoose": "^9.2.3",
+    "next": "16.1.6",
+    "next-auth": "^4.24.13",
+    "pdf-parse": "^2.4.5",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-dropzone": "^15.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.6",
+    "typescript": "^5"
+  }
+}
